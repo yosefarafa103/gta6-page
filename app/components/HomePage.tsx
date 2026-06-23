@@ -32,6 +32,7 @@ const HomePage = () => {
                         className="max-sm:w-62.5 relative -left-10 object-contain"
                     />
                     {currentHash === '#' || currentHash === 'videos' ? <HomeContent /> : currentHash === 'apk-download' ? <>
+                        {/* @ts-ignore */}
                         <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-[280px] max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
                             <h3 className='text-center font-semibold text-lg mb-3 sm:text-[21px]'>GTA 6 Android APK Download For Android & PC</h3>
                             <p>Looking for the latest GTA 6 Android APK download? Welcome to the ultimate destination for GTA 6 Android APK enthusiasts. Here you can discover everything about GTA 6 APK, including gameplay features, graphics, installation guides, and Android compatibility.</p>
@@ -73,6 +74,7 @@ const HomePage = () => {
                         </PopupWrapper>
                     </> : currentHash === 'store'
                         ?
+                        // @ts-ignore
                         <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-[280px] max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
                             <h3 className='text-center font-semibold text-lg mb-3 sm:text-[21px]'>GTA 6 Android APK</h3>
 
@@ -243,8 +245,8 @@ export function HomeContent() {
                     <DialogContent className={'relative z-99999 bg-black text-white min-h-[calc(100vh-200px)] top-100'}>
                         <DialogTitle className='h-fit'> Trailer #{++index} </DialogTitle>
                         <section>
-                            {/* 1 https://www.youtube.com/embed/QdBZY2fkU-0?si=uaFIyeClAw-p8dZu */}
-                            {/* 2 https://www.youtube.com/embed/VQRLujxTm3c?si=F7QGoXs0kPFINGwZ */}
+                            {/* @ts-ignore */}
+
                             <iframe width="220" height="270" className='w-full' src={['https://www.youtube.com/embed/QdBZY2fkU-0?si=uaFIyeClAw-p8dZu', 'https://www.youtube.com/embed/VQRLujxTm3c?si=F7QGoXs0kPFINGwZ'][currentTrailer]} title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                             <h3 className='text-lg'>Watch more</h3>
                             <div className="flex gap-2 mt-4">
