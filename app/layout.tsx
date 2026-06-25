@@ -4,13 +4,11 @@ import { Inter, } from "next/font/google";
 import { cn } from "@/lib/utils";
 import firstHalf from '@/images/Rectangle 2.png'
 import secoundHalf from '@/images/ChatGPT Image Jun 19, 2026, 02_28_14 PM.png'
-import Image from "next/image";
 const interFont = Inter({
   variable: "--font-geist-sans",
   subsets: ["latin"],
   weight: ["700", "900", '500', '600']
 });
-import gta_logo from '@/images/ChatGPT Image Jun 19, 2026, 02_39_02 PM.png'
 
 
 export const metadata: Metadata = {
@@ -19,6 +17,7 @@ export const metadata: Metadata = {
   icons: {
     icon: 'gta-logo.png'
   },
+
 };
 
 export default function RootLayout({
@@ -32,8 +31,8 @@ export default function RootLayout({
       className={cn("h-full", interFont.className)}
     >
       <body className="h-screen flex flex-col relative">
-        <img src={firstHalf.src} className='max-sm:hidden select-none absolute h-[calc(100vh-100px)] left-0 z-10 top-25' alt="" />
-        <img src={secoundHalf.src} className='select-none object-cover absolute w-full sm:w-[70%] h-[calc(100vh-100px)] max-sm:opacity-80 mask top-25 right-0
+        <img src={firstHalf.src} className='max-sm:hidden select-none absolute h-[calc(100vh-100px)] left-0 z-10 top-18' alt="" />
+        <img src={secoundHalf.src} className='select-none object-cover absolute w-full sm:w-[70%] h-[calc(100vh-100px)] max-sm:opacity-80 mask top-18 right-0
             ' alt="" />
         {children}
 

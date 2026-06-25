@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button'
-import gta_logo from '@/images/ChatGPT Image Jun 19, 2026, 02_39_02 PM.png'
+import gta_logo from '@/images/20260623_010548.png'
 import Image, { StaticImageData } from 'next/image'
 import andriod from '@/images/android.png'
 import windows from '@/images/b2738e40d6c7dfa7204979d101fbea54f6e6090a.png'
@@ -15,25 +15,26 @@ import game from '@/images/ChatGPT Image Jun 19, 2026, 03_22_43 PM.png'
 import { ChevronRight } from 'lucide-react'
 import { useCurrentHash } from '@/hooks/useCurrentHash'
 import PopupWrapper from './PopupWrapper'
-import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogOverlay, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
+import { Dialog, DialogContent, DialogOverlay, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import { useState } from 'react'
+import rp from "@/images/d957c027260bdd68f7b4a9ed0bac25a28d0d5310.png"
 const HomePage = () => {
     const { currentHash } = useCurrentHash()
     console.log(currentHash);
     return (
-        <section className='relative bg-white'>
-            <div className='sm:px-10 px-3 text-white absolute w-full top-5 z-[9999] '>
+        <section className='relative bg-white z-99'>
+            <div className='sm:px-10 px-3 text-white absolute w-full top-0 z-9999 '>
                 <div className="flex flex-col gap-2">
                     <Image
                         src={gta_logo}
                         width={220}
                         height={130}
                         alt="gta6 Logo"
-                        className="max-sm:w-62.5 relative -left-10 object-contain"
+                        className="max-sm:w-62.5 relative -left-5 object-contain"
                     />
-                    {currentHash === '#' || currentHash === 'videos' ? <HomeContent /> : currentHash === 'apk-download' ? <>
+                    {['videos', "#", "", 'games'].includes(currentHash) ? <HomeContent /> : currentHash === 'apk-download' ? <>
                         {/* @ts-ignore */}
-                        <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-[280px] max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
+                        <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-70 max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
                             <h3 className='text-center font-semibold text-lg mb-3 sm:text-[21px]'>GTA 6 Android APK Download For Android & PC</h3>
                             <p>Looking for the latest GTA 6 Android APK download? Welcome to the ultimate destination for GTA 6 Android APK enthusiasts. Here you can discover everything about GTA 6 APK, including gameplay features, graphics, installation guides, and Android compatibility.</p>
                             <section>
@@ -75,7 +76,7 @@ const HomePage = () => {
                     </> : currentHash === 'store'
                         ?
                         // @ts-ignore
-                        <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-[280px] max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
+                        <PopupWrapper classname='text-[#F9F9F9] opacity-90 max-sm:w-[95%] max-sm:top-70 max-sm:overflow-y-scroll max-sm:h-[70vh] max-sm:text-sm'>
                             <h3 className='text-center font-semibold text-lg mb-3 sm:text-[21px]'>GTA 6 Android APK</h3>
 
                             <p>GTA 6 Android APK is one of the most searched gaming topics among mobile players worldwide. Fans are eager to experience the next generation of open-world gameplay inspired by Vice City, advanced graphics, and immersive missions directly on Android devices and PC.</p>
@@ -231,22 +232,21 @@ export function HomeContent() {
             className="flex gap-4 mt-4 max-lg:overflow-x-scroll"
         >
             {[t1, t2, t3, t4].map((el, index) => (
-                <Dialog key={index}>
+                <Dialog key={index} >
                     <DialogTrigger>
                         <Image
                             src={el.src}
                             alt={`preview-${index}`}
                             width={280}
                             height={160}
-                            className="cursor-pointer rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_#A33BA5]"
+                            className="cursor-pointer min-w-70 rounded-xl transition-all duration-300 sm:hover:scale-105 hover:shadow-[0_0_25px_#A33BA5]"
                         />
                     </DialogTrigger>
                     <DialogOverlay />
-                    <DialogContent className={'relative z-99999 bg-black text-white min-h-[calc(100vh-200px)] top-100'}>
+                    <DialogContent className={'fixed z-99999 bg-black text-white min-h-[calc(100vh-200px)] top-100'}>
                         <DialogTitle className='h-fit'> Trailer #{++index} </DialogTitle>
                         <section>
                             {/* @ts-ignore */}
-
                             <iframe width="220" height="270" className='w-full' src={['https://www.youtube.com/embed/QdBZY2fkU-0?si=uaFIyeClAw-p8dZu', 'https://www.youtube.com/embed/VQRLujxTm3c?si=F7QGoXs0kPFINGwZ'][currentTrailer]} title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                             <h3 className='text-lg'>Watch more</h3>
                             <div className="flex gap-2 mt-4">
@@ -266,5 +266,15 @@ export function HomeContent() {
                 </Dialog>
             ))}
         </section>
+        <div className="flex gap-2 mt-5">
+            <Image width={100} height={200} alt='rp_logo' src={rp.src} className='max-[500px]:w-15' />
+            <h4 className='text-[#F9F9F9] opacity-50 max-w-90 font-semibold max-sm:text-xs text-sm mt-5'>
+                © 2026 GTA 6 ANDROID APK.
+                GTA 6 ANDROID APK DOWNLOAD FOR ANDROID,
+                PC AND MOBILE DEVICES. EXPLORE VICE CITY,
+                ENJOY NEXT-GEN GRAPHICS, OPEN WORLD MISSIONS
+                AND THE LATEST GTA 6 APK VERSION.
+            </h4>
+        </div>
     </>
 }
