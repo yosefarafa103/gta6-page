@@ -35,7 +35,6 @@ export default function RootLayout({
         <img src={secoundHalf.src} className='select-none object-cover absolute w-full sm:w-[70%] h-[calc(100vh-100px)] max-sm:opacity-80 mask top-18 right-0
             ' alt="" />
         {children}
-
       </body>
     </html>
   );

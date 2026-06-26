@@ -170,43 +170,54 @@ export function HomeContent() {
             <br />
             Vice City exploration and immersive missions.</p>
         <div className="flex max-sm:flex-col max-sm:gap-2 gap-5 sm:items-center mt-5 w-fit">
-            <Button
-                className="w-full bg-linear-to-r from-[#8C2D97] to-[#F87810] text-white border-0 hover:opacity-90 flex gap-5 sm:w-fit sm:pr-8.75 py-6 font-bold text-sm rounded-sm"
-            >
-                <Image
-                    src={andriod.src}
-                    width={60}
-                    height={75}
-                    alt="gta6 Logo"
-                />
-                DOWNLOAD GTA 6 APK
-                <Image
-                    src={arrow.src}
-                    width={40}
-                    height={75}
-                    alt="gta6 Logo"
-                    className='rotate-270 sm:hidden relative max-sm:-left-3'
-                />
-            </Button>
-            <Button
-                className="w-full border-[#8C2D97] border-2 text-white hover:opacity-90 flex gap-2 sm:w-fit pr-8.75 py-6 font-bold text-sm rounded-sm bg-transparent"
-            >
-                <Image
-                    src={windows.src}
-                    width={60}
-                    height={75}
-                    className='relative max-sm:-left-4'
-                    alt="gta6 Logo"
-                />
-                DOWNLOAD GTA 6 PC
-                <Image
-                    src={arrow.src}
-                    width={40}
-                    height={75}
-                    alt="gta6 Logo"
-                    className='rotate-270 sm:hidden relative max-sm:left-3'
-                />
-            </Button>
+            <a
+                href="#" download={'./file.svg'}>
+
+                <Button
+                    className="w-full bg-linear-to-r from-[#8C2D97] to-[#F87810] text-white border-0 hover:opacity-90 flex gap-5 sm:w-fit sm:pr-8.75 py-6 font-bold text-sm rounded-sm"
+                >
+                    <Image
+                        src={andriod.src}
+                        width={60}
+                        height={75}
+                        alt="gta6 Logo"
+                    />
+
+                    DOWNLOAD GTA 6 APK
+                    <Image
+                        src={arrow.src}
+                        width={40}
+                        height={75}
+                        alt="gta6 Logo"
+                        className='rotate-270 sm:hidden relative max-sm:-left-3'
+                    />
+                </Button>
+
+            </a>
+            <a
+                href="#" download={'./vercel.svg'}>
+
+                <Button
+                    className="w-full border-[#8C2D97] border-2 text-white hover:opacity-90 flex gap-2 sm:w-fit pr-8.75 py-6 font-bold text-sm rounded-sm bg-transparent"
+                >
+                    <Image
+                        src={windows.src}
+                        width={60}
+                        height={75}
+                        className='relative max-sm:-left-4'
+                        alt="gta6 Logo"
+                    />
+                    DOWNLOAD GTA 6 PC
+                    <Image
+                        src={arrow.src}
+                        width={40}
+                        height={75}
+                        alt="gta6 Logo"
+                        className='rotate-270 sm:hidden relative max-sm:left-3'
+                    />
+                </Button>
+            </a>
+
         </div>
         <div className="flex sm:gap-2 items-center max-sm:flex-wrap">
             {[
@@ -218,7 +229,7 @@ export function HomeContent() {
                 <GameInfo title={el.title.toUpperCase()} desc={el.desc} icon={el.img} />
             ))}
         </div>
-        <section className='sm:hidden flex items-center justify-between'>
+        <section className='sm:hidden flex items-center justify-between h-fit'>
             <h3>Explore Vice City</h3>
 
             <span className='flex uppercase text-[#A33BA5]'>view all
@@ -243,7 +254,7 @@ export function HomeContent() {
                         />
                     </DialogTrigger>
                     <DialogOverlay />
-                    <DialogContent className={'fixed z-99999 bg-black text-white min-h-[calc(100vh-200px)] top-100'}>
+                    <DialogContent className={'fixed z-99999 bg-black text-white top-100'}>
                         <DialogTitle className='h-fit'> Trailer #{++index} </DialogTitle>
                         <section>
                             {/* @ts-ignore */}

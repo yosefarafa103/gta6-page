@@ -6,6 +6,7 @@ import list from "@/images/list.png";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { useCurrentHash } from "@/hooks/useCurrentHash";
+import Link from "next/link";
 
 const links = [
     { name: "Games", href: "/games", icon: ChevronDown },
@@ -49,11 +50,17 @@ export default function Header() {
                 </nav>
             </div>
             <Button className="border-solid border-2 border-[#7A3084] bg-transparent py-5 pl-6 pr-4 text-[#F9F9F9] font-semibold text-[17px] rounded-sm lg:hidden max-[500px]:text-xs ">
-                Download GTA 6 APK
+                {/* For APK */}
+                <a href="#" download={'./file.svg'}>
+                    Download GTA 6 APK
+                </a>
             </Button>
             <section className="flex gap-2 items-center">
                 <Button className="border-solid border-2 border-[#7A3084] py-5 bg-transparent pl-6 pr-4 text-[#F9F9F9] font-semibold text-[17px] rounded-sm max-lg:hidden">
-                    Download GTA 6 APK
+                    {/* For APK */}
+                    <a href="#" download={'./file.svg'}>
+                        Download GTA 6 APK
+                    </a>
                 </Button>
                 <Image
                     className="sm:hidden"
